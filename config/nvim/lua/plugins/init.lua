@@ -1,6 +1,7 @@
 local conform = require "configs.conform"
 local nvimtree = require "configs.nvimtree"
 local render_markdown = require "configs.render_markdown"
+local opencode = require "configs.opencode"
 
 return {
   {
@@ -82,5 +83,11 @@ return {
       search = {}, -- if you add your own searches, they go here.
       options = {}, -- if you add plugin options, they go here.
     },
+  },
+  {
+    "nickjvandyke/opencode.nvim",
+    version = "v0.6.0", -- Latest stable release
+    config = opencode.config,
+    event = "VeryLazy",
   },
 }
